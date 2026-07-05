@@ -1,5 +1,4 @@
-# Parentrics Team (Webveda Clone)
-
+# Parentrics Team
 A responsive, dynamic web application designed to showcase pediatric and parent coaching services, originally inspired by the WebVeda design but tailored for Dr. Abhishek Tiwari and the Parentrics Team. Built using modern HTML, CSS, and Vanilla JavaScript without any heavy external frameworks.
 
 ## 🚀 Features
